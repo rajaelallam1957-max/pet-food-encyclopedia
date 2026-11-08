@@ -1,2 +1,2 @@
 # pet-food-encyclopedia
-Pet Food Encyclopedia Learn Project love
+Pet Food Encyclopedia- Learn.Protect.Love
